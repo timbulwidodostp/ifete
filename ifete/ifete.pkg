@@ -1,4 +1,41 @@
-D 'cixr': Kwiatkowski-Phillips-Schmidt-Shin test for stationarity Use kpss With STATA 19
+D 'ifete': Estimation and inference of treatment effects in panel data with interactive fixed effects Use ifete With STATA 19
 D
-F kpss.ado
-F kpss.hlp
+F colorpalette.ado
+F colorpalette.hlp
+F grc1leg.ado
+F grc1leg.hlp
+F ifete.ado
+F ifete.sthlp
+F labcd.ado
+F labcd.hlp
+F labcopy.ado
+F labcopy.hlp
+F labdel.ado
+F labdel.hlp
+F labdtch.ado
+F labdtch.hlp
+F lablog.ado
+F lablog.hlp
+F labmap.ado
+F labmap.hlp
+F labmask.ado
+F labmask.hlp
+F labnoeq.ado
+F labnoeq.hlp
+F labvalch.ado
+F labvalch.hlp
+F labvalclone.ado
+F labvalclone.sthlp
+F labvalcombine.ado
+F labvalcombine.hlp
+F labvarch.ado
+F labvarch.hlp
+F linepalette.ado
+F linepalette.hlp
+F palettes.hlp
+F panelview.ado
+F panelview.sthlp
+F sencode.ado
+F sencode.sthlp
+F symbolpalette.ado
+F symbolpalette.hlp
