@@ -2,4 +2,4 @@
 1
 2
 3
-p kpss Kwiatkowski-Phillips-Schmidt-Shin test for stationarity Use kpss With STATA 19
+p ifete Estimation and inference of treatment effects in panel data with interactive fixed effects Use ifete With STATA 19
