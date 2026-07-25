@@ -1,6 +1,8 @@
 # ifete
 Estimation and inference of treatment effects in panel data with interactive fixed effects Use ifete With STATA 19
 
+https://www.youtube.com/watch?v=qOFBeKcfKFw
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
